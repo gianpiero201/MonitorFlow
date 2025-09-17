@@ -1,0 +1,6 @@
+@MonitorFlow_HostAddress = http://localhost:5290
+
+GET {{MonitorFlow_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
