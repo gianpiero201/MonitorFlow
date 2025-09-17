@@ -23,6 +23,9 @@ builder.Services.AddJwtAuthentication(builder.Configuration);
 // Authorization
 builder.Services.AddAuthorization();
 
+// HttpClient
+builder.Services.AddHttpClient();
+
 // Services
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IEmailService, EmailService>();

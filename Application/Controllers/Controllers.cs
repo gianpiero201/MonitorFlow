@@ -676,7 +676,7 @@ namespace MonitorFlow.Api.Controllers
 
                 if (userSettings == null)
                 {
-                    return NotFound(ApiResponse<LogEntryDto>.ErrorResult("Log not found"));
+                    return NotFound(ApiResponse<UserSettingsDto>.ErrorResult("UserSettings not found"));
                 }
 
                 var userSettingsDto = new UserSettingsDto
